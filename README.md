@@ -2,35 +2,39 @@
 
 ### Generative AI & Software Engineer | IIIT Delhi '26
 
-I build LLM-powered applications and full-stack products — from document-aware chatbots to production-style web services.
+I build LLM-powered applications and full-stack products — from document-aware chatbots to web services — and I also enjoy working close to the metal, such as a SimpleRISC assembler and simulator written in Python.
 
 **Open to:** AI/GenAI Engineer · Software Engineer roles in Pune, Mumbai, Bengaluru, Hyderabad & Remote
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat&logo=linkedin)](https://www.linkedin.com/in/aditya-kamble-2653223a8/)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat&logo=react&logoColor=black)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 
-## 🚀 Featured Projects
+## 🚀 Featured projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| [AI Conversational Chatbot](https://github.com/adibkamble1940-ui/AI-Conversational-Chatbot) | Chat with PDF/TXT/DOCX documents, streaming answers, conversation memory, voice input | Python · Streamlit · LangChain · Groq |
-| [QuickCut URL Shortener](https://github.com/adibkamble1940-ui/Quickcut-URL-Shortner) | URL shortening service with REST APIs, rate limiting, validation & click analytics | React · Node.js · Express · MongoDB |
-| [SimpleRISC Assembler & Simulator](https://github.com/adibkamble1940-ui/CO_PROJECT) | Assembler + simulator for a RISC instruction set | Python |
-| [Interactive Water Cycle Simulation](https://github.com/adibkamble1940-ui/interactive-water-cycle-simulation) | Interactive science simulation with hardware input | JavaScript · p5.js · Arduino |
+### 💬 [AI Conversational Chatbot](https://github.com/adityabkamble/AI-Conversational-Chatbot)
+Streamlit chat app powered by a Groq-hosted LLM via LangChain. Upload a PDF, TXT or DOCX document and ask questions about it — relevant passages are selected with keyword-overlap retrieval and passed to the model as context. Supports bring-your-own-key for public demos.
+
+`Python` · `Streamlit` · `LangChain` · `Groq`
+
+### 🔗 [QuickCut — URL Shortener](https://github.com/adityabkamble/quickcut-url-shortener)
+Full-stack URL shortener with custom aliases, click recording (timestamp, referrer, user agent), rate limiting and Helmet security headers.
+
+`React` · `Vite` · `Node.js` · `Express` · `MongoDB`
+
+### 🖥️ [CO Project — SimpleRISC Assembler & Simulator](https://github.com/adityabkamble/CO_PROJECT)
+Computer Organisation course project: an assembler that translates SimpleRISC assembly to 32-bit binary, plus a simulator that executes it and traces registers, flags and memory. Includes automated graders and test cases.
+
+`Python` · `Computer Architecture` · `Assembler` · `Simulator`
 
 ## 🛠️ Skills
 
-**AI/ML:** Generative AI · Agentic AI · LangChain · NLP · Deep Learning
-**Backend:** Python · FastAPI · Node.js · Express · REST APIs · SQL · MongoDB
-**Frontend:** React · JavaScript
-**Tools:** Docker · Kubernetes · Git/GitHub · CI/CD
-**Core CS:** DSA (250+ LeetCode problems) · OOP · Operating Systems · C/C++
+**Languages:** Python · JavaScript · C · C++ · HTML · CSS
 
-## 🎓 Education
-B.Tech (EVE), Indraprastha Institute of Information Technology Delhi (IIIT Delhi), 2022–2026
+**Frameworks & tools:** React · Node.js · Express · Streamlit · LangChain · MongoDB · Git · GitHub
 
-📫 Reach me on [LinkedIn](https://www.linkedin.com/in/aditya-kamble-2653223a8/)
+**Interests:** AI/LLM applications · Full-stack development · System design · Computer architecture
+
+## 📫 Connect with me
+
+- LinkedIn: [aditya-kamble-2653223a8](https://www.linkedin.com/in/aditya-kamble-2653223a8/)
+- Email: adibkamble1940@gmail.com
+- GitHub: [@adityabkamble](https://github.com/adityabkamble)
